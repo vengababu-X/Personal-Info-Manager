@@ -1,11 +1,11 @@
 # --- Advanced Personal Information Manager (Week 1 Final Code) ---
 
 # 1. Define Variables & Data Structures
-my_name = "Alex Johnson"
-my_age = 23         # Integer
-my_city = "San Francisco"
+my_name = "Boligorla Vengababu"
+my_age = 21         # Integer
+my_city = "kavali"
 # Using a List [] to hold multiple distinct hobbies
-my_hobbies_list = ["Reading technical books", "Hiking", "Playing guitar"]
+my_hobbies_list = ["Reading technical books", "watchingh anime ", "Playing guitar"]
 
 VOTING_AGE = 18  # Constant for clarity
 
